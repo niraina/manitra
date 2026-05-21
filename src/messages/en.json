@@ -1,0 +1,48 @@
+{
+  "Index": {
+    "title": "Minimalist Developer Portfolio",
+    "description": "Hi, I'm a passionate developer specializing in modern web applications.",
+    "hero": {
+      "greeting": "Hello, I'm",
+      "name": "Alexia",
+      "role": "Fullstack Developer",
+      "description": "Building digital experiences that combine performance and minimalist design.",
+      "cta": "View Projects"
+    },
+    "nav": {
+      "about": "About",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "about": {
+      "title": "About Me",
+      "description1": "I am a Fullstack Developer with 5 years of experience in creating robust and scalable web applications.",
+      "description2": "My approach focuses on clean code, user-centric design, and continuous learning of new technologies.",
+      "skills": "Technical Skills"
+    },
+    "projects": {
+      "title": "Featured Projects",
+      "view": "View Project",
+      "items": {
+        "1": {
+          "title": "E-commerce Platform",
+          "description": "A full-featured online store with payment integration.",
+          "tags": ["Next.js", "Stripe", "Tailwind"]
+        },
+        "2": {
+          "title": "Task Management App",
+          "description": "A productivity tool for teams to manage projects efficiently.",
+          "tags": ["React", "Node.js", "MongoDB"]
+        }
+      }
+    },
+    "contact": {
+      "title": "Get in Touch",
+      "description": "Have a project in mind or just want to say hi? Feel free to reach out!",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message"
+    }
+  }
+}

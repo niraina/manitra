@@ -1,0 +1,48 @@
+{
+  "Index": {
+    "title": "Minimalistisches Entwickler-Portfolio",
+    "description": "Hallo, ich bin eine leidenschaftliche Entwicklerin, die sich auf moderne Webanwendungen spezialisiert hat.",
+    "hero": {
+      "greeting": "Hallo, ich bin",
+      "name": "Alexia",
+      "role": "Fullstack-Entwicklerin",
+      "description": "Digitale Erlebnisse schaffen, die Leistung und minimalistisches Design vereinen.",
+      "cta": "Projekte ansehen"
+    },
+    "nav": {
+      "about": "Über mich",
+      "projects": "Projekte",
+      "contact": "Kontakt"
+    },
+    "about": {
+      "title": "Über mich",
+      "description1": "Ich bin eine Fullstack-Entwicklerin mit 5 Jahren Erfahrung in der Erstellung robuster und skalierbarer Webanwendungen.",
+      "description2": "Mein Ansatz konzentriert sich auf sauberen Code, benutzerzentriertes Design und kontinuierliches Lernen neuer Technologien.",
+      "skills": "Technische Fähigkeiten"
+    },
+    "projects": {
+      "title": "Ausgewählte Projekte",
+      "view": "Projekt ansehen",
+      "items": {
+        "1": {
+          "title": "E-Commerce Plattform",
+          "description": "Ein voll funktionsfähiger Online-Shop mit Zahlungsintegration.",
+          "tags": ["Next.js", "Stripe", "Tailwind"]
+        },
+        "2": {
+          "title": "Task-Management-App",
+          "description": "Ein Produktivitätstool für Teams.",
+          "tags": ["React", "Node.js", "MongoDB"]
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontakt aufnehmen",
+      "description": "Haben Sie ein Projekt im Sinn oder möchten Sie einfach nur Hallo sagen? Melden Sie sich gerne!",
+      "name": "Name",
+      "email": "E-Mail",
+      "message": "Nachricht",
+      "send": "Nachricht senden"
+    }
+  }
+}
